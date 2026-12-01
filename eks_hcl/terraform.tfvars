@@ -1,0 +1,1 @@
+subnet_ids = ["subnet- # of AZ first of same region", "subnet- # of AZ second of same region"]
